@@ -63,17 +63,17 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:'Camel','Amiri'
 <p class="d">في قـــاعة الدرعيــة - بنادِي ضبَّاط وزارة الداخلية</p>
 <div class="count"><div><b id="d">٠</b><span>يوم</span></div><div><b id="h">٠</b><span>ساعة</span></div><div><b id="m">٠</b><span>دقيقة</span></div><div><b id="s">٠</b><span>ثانية</span></div></div>
 <a class="btn main" id="map" href="https://maps.app.goo.gl/D4LvHwzcfxVHTVz27">موقع القاعة</a>
-<a class="btn" id="cal" href="#">أضف الموعد للتقويم</a>
+<a class="btn" id="cal" href="event.ics">أضف الموعد للتقويم</a>
 <p class="t cal">شاكـــرِينَ لَكُـــمْ تَــلبـيَة الدعــوَة</p>
 <p class="t sm2">نسعد باستقبالكم من بعد صلاة المغرب</p>
 </div>
 </main>
 <script>
-var EVENT=new Date('2027-01-13T20:00:00+03:00');
+var EVENT=new Date('2027-01-13T18:00:00+03:00');
 var TITLE='حفل زواج ماجد بن عبدالله المجلي';
 function f(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,'')}
 var end=new Date(EVENT.getTime()+3*3600000);
-document.getElementById('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(TITLE)+'&location='+encodeURIComponent('قاعة الدرعية - نادي ضباط وزارة الداخلية')+'&dates='+f(EVENT)+'/'+f(end);
+var gcal='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(TITLE)+'&location='+encodeURIComponent('قاعة الدرعية - نادي ضباط وزارة الداخلية')+'&dates=20270113T180000/20270113T233000&ctz=Asia%2FRiyadh';
 function ar(n){return String(n).replace(/\d/g,function(x){return '٠١٢٣٤٥٦٧٨٩'[x]})}
 function tick(){var t=Math.max(0,EVENT-new Date());
 document.getElementById('d').textContent=ar(Math.floor(t/864e5));
