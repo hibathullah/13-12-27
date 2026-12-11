@@ -10,8 +10,8 @@ DTSTART:20270113T150000Z
 DTEND:20270113T203000Z
 SUMMARY:حفل زواج ماجد بن عبدالله المجلي
 LOCATION:قاعة الدرعية - نادي ضباط وزارة الداخلية\, الرياض
-DESCRIPTION:نسعد باستقبالكم من بعد صلاة المغرب\nموقع القاعة: https://maps.app.goo.gl/D4LvHwzcfxVHTVz27
-URL:https://maps.app.goo.gl/D4LvHwzcfxVHTVz27
+DESCRIPTION:نسعد باستقبالكم من بعد صلاة المغرب\nموقع القاعة: https://goo.gl/maps/EmUqiSjbez8YSofe6
+URL:https://goo.gl/maps/EmUqiSjbez8YSofe6
 BEGIN:VALARM
 TRIGGER:-P1D
 ACTION:DISPLAY
